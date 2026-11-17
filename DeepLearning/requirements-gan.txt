@@ -1,0 +1,4 @@
+# Install a matched torch/torchvision pair for your CPU or GPU using pytorch.org.
+torch>=2.4
+torchvision>=0.19
+matplotlib>=3.8
